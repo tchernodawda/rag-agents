@@ -1,0 +1,27 @@
+## For networking
+gunicorn==27.0.1
+pandas==3.1.1
+flask-sse==1.0.0
+httpx_sse==0.4.3
+starlette==1.10.0
+
+## LangChain
+langserve==0.3.3
+langchain==1.5.2
+langchain-core==1.8.5
+langchain-nvidia-ai-endpoints==1.5.0
+langchain-text-splitters==1.2.0
+langchain-community==0.4.2
+langchain_openai==1.8.5
+
+## Vectorstores
+faiss-cpu==1.16.0
+
+## For Arxiv
+arxiv==4.1.0
+pymupdf==2.2
+
+## Gradio
+gradio==6.32.0
+fastapi==0.165.0
+pydantic==2.14.4

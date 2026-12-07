@@ -1,0 +1,6 @@
+-r ../services/model/litellm_wrapper-requirements.txt
+langchain-nvidia-ai-endpoints==1.5.0
+PyYAML==6.0.4
+fastembed==0.9.1
+pymupdf==2.2
+arxiv==4.1.0

@@ -1,0 +1,7 @@
+# The course chatbot imports only these (chatbot_app.py).
+fastapi==0.165.0
+uvicorn==0.54.0
+gradio==6.32.0
+nbformat==5.11.1
+pillow==13.0.0
+requests==2.34.2
